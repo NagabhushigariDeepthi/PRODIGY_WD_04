@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepthi Portfolio</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+
+      <div class="logo">Portfolio</div>
+
+      <ul class="nav-links">
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('about')">About</a></li>
+        <li><a href="#" onclick="showPage('skills')">Skills</a></li>
+        <li><a href="#" onclick="showPage('projects')">Projects</a></li>
+        <li><a href="#" onclick="showPage('education')">Education</a></li>
+        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- HOME PAGE -->
+  <section id="home" class="page active hero">
+
+    <div class="hero-content">
+
+      <h1>Hi, I'm <span>Deepthi</span></h1>
+
+      <h3>Computer Science and Engineering (Data Science) Student</h3>
+
+      <p>
+        Passionate about Web Development, Java Programming,
+        Problem Solving, and creating modern responsive applications.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn" onclick="showPage('projects')">View Projects</button>
+
+        <button class="btn btn-outline" onclick="showPage('contact')">
+          Contact Me
+        </button>
+      </div>
+
+    </div>
+    <div class="hero-image">
+      <img src="DEEPTHI.jpg" alt="Profile">
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT PAGE -->
+  <section id="about" class="page section">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-card">
+
+      <p>
+        I am a Computer Science and Engineering (Data Science) student at Mohan Babu University.
+        I have strong interest in coding, analytics, and modern web technologies.
+      </p>
+
+      <p>
+        Skilled in Java, SQL, HTML, CSS, and JavaScript.
+        I enjoy building responsive websites and solving real-world problems.
+      </p>
+
+      <p>
+        I continuously improve my technical and problem-solving skills
+        through projects and hands-on learning.
+      </p>
+
+      <p>
+        Career Objective:
+        Looking for opportunities where I can use my technical
+        and analytical skills while learning and contributing to the organization.
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- SKILLS PAGE -->
+  <section id="skills" class="page section">
+
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-card">Java</div>
+      <div class="skill-card">DSA</div>
+      <div class="skill-card">Python</div>
+      <div class="skill-card">SQL</div>
+      <div class="skill-card">HTML5</div>
+      <div class="skill-card">CSS3</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">Problem Solving</div>
+      <div class="skill-card">Reasoning</div>
+      <div class="skill-card">Aptitude</div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PROJECTS PAGE -->
+  <section id="projects" class="page section">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+        <h3>Health Management System using IoT</h3>
+
+        <p>
+          Developed an IoT-based system to monitor and manage
+          patient health data in real time using connected sensors.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Elite Cars using Web Technology</h3>
+
+        <p>
+          Created a web application to manage and monitor electric
+          vehicle details and related services.
+        </p>
+      </div>
+<div class="project-card">
+        <h3>AI Counterfeit Product Detection</h3>
+
+        <p>
+          Developed an AI-based system to identify counterfeit products
+          using image analysis and machine learning techniques.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- EDUCATION PAGE -->
+  <section id="education" class="page section">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-container">
+
+      <div class="edu-card">
+        <h3>B.Tech - Computer Science (Data Science)</h3>
+
+        <p>Mohan Babu University</p>
+
+        <span>2023 - 2027 | CGPA: 9.0</span>
+      </div>
+
+      <div class="edu-card">
+        <h3>Intermediate (MPC)</h3>
+
+        <p>Narayana Junior College</p>
+
+        <span>2021 - 2023 | 95%</span>
+      </div>
+
+      <div class="edu-card">
+        <h3>SSC</h3>
+
+        <p>Sri Sai Vijetha HS</p>
+
+        <span>2020 - 2021 | 95%</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT PAGE -->
+  <section id="contact" class="page section">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p>deepthi@gmail.com</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Phone</h3>
+        <p>6789928637</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Location</h3>
+        <p>Tirupati, Andhra Pradesh</p>
+      </div>
+
+     
+
+    </div>
+
+  </section>
+
+ <!-- Footer -->
+  <footer>
+    <p>© 2026 Deepthi Portfolio | Designed with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+      
